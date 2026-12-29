@@ -43,7 +43,22 @@
 - Claude Desktop 配置示例：[`configs/claude-desktop.json`](./configs/claude-desktop.json)
 - Cursor 项目级配置示例：[`configs/cursor-mcp.json`](./configs/cursor-mcp.json)
 - Windsurf 配置示例：[`configs/windsurf-mcp.json`](./configs/windsurf-mcp.json)
-- 完整工具列表与参数说明：[https://duan.cn/agent](https://duan.cn/agent?ref=github) · [OpenAPI v1](https://duan.cn/openapi-v1.json) · [llms.txt](https://duan.cn/llms.txt)
+- 官方 MCP Registry 元数据：[`server.json`](./server.json) · 线上自发现卡片：[`.well-known/mcp/server-card.json`](https://duan.cn/.well-known/mcp/server-card.json)
+- 完整工具列表与参数说明：[https://duan.cn/agent](https://duan.cn/agent?ref=github) · [English Global Hub](https://duan.cn/en?ref=github) · [OpenAPI v1](https://duan.cn/openapi-v1.json) · [llms.txt](https://duan.cn/llms.txt)
+
+### 内置 11 个只读 MCP 工具（Keyless Streamable HTTP）
+
+| 工具名 | 核心能力（English / 中文） |
+| :--- | :--- |
+| `duanhot_get_overseas_apps` | 46-country Overseas Short-Drama App Rankings (ReelShort / DramaBox / NetShort / DramaWave) & daily movers |
+| `duanhot_get_hot_dramas` | Daily hit short-drama charts (`overseas_hot` / `domestic_hot` / `comic_hot` / `ai_hot` / `domestic_new`) |
+| `duanhot_get_ai_models` | AI video model cost-effectiveness index (Kling / Wan / Vidu / Seedance / Veo) + 60-episode hybrid budget |
+| `duanhot_get_overseas_radar` | Overseas genre opportunity radar (Blue Ocean / Crowded / Prohibited) + 5-region CPM & monetization matrix |
+| `duanhot_get_latest` | Latest curated short-drama & AI micro-drama news (24h / 7d) |
+| `duanhot_search` | Keyword search across global short-drama intelligence |
+| `duanhot_get_hot_topics` | Real-time multi-source hot stories Top 10 |
+| `duanhot_get_story` | Full multi-source timeline & AI digest for a story |
+| `duanhot_get_daily` / `weekly` / `monthly` | Structured daily, weekly, and monthly industry briefings |
 
 ---
 
