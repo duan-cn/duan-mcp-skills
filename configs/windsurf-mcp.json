@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "duan-cn": {
+      "serverUrl": "https://duan.cn/api/mcp"
+    }
+  }
+}
