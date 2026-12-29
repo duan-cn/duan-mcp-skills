@@ -1,7 +1,8 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "cn.duan/short-drama-mcp",
-  "description": "Free, keyless remote Streamable HTTP MCP server for global short-drama & AI micro-drama intelligence: 46-country App rankings (ReelShort, DramaBox, NetShort, DramaWave), daily hit drama charts, reroll-adjusted AI video model cost index (Kling, Wan, Vidu, Seedance, Veo), overseas genre radar, and daily briefings.",
+  "title": "duan.cn Short Drama & AI Micro-Drama Intelligence",
+  "description": "Free keyless MCP for global short-drama rankings, AI video model costs, genre radar & news.",
   "version": "4.0.0",
   "websiteUrl": "https://duan.cn/en",
   "repository": {
