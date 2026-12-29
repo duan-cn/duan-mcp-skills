@@ -44,7 +44,7 @@
 - Cursor 项目级配置示例：[`configs/cursor-mcp.json`](./configs/cursor-mcp.json)
 - Windsurf 配置示例：[`configs/windsurf-mcp.json`](./configs/windsurf-mcp.json)
 - 官方 MCP Registry 元数据：[`server.json`](./server.json) · 线上自发现卡片：[`.well-known/mcp/server-card.json`](https://duan.cn/.well-known/mcp/server-card.json)
-- 免装 MCP 直读（纯 Markdown Agent 端点）：[`/api/v1/agent`](https://duan.cn/api/v1/agent) · [`/overseas-apps`](https://duan.cn/api/v1/agent/overseas-apps) · [`/hot-dramas`](https://duan.cn/api/v1/agent/hot-dramas) · [`/ai-models`](https://duan.cn/api/v1/agent/ai-models) · [`/overseas-radar`](https://duan.cn/api/v1/agent/overseas-radar)
+- 免装 MCP 直读（纯 Markdown Agent 端点）：[`/api/v1/agent`](https://duan.cn/api/v1/agent) · [`/overseas-apps`](https://duan.cn/api/v1/agent/overseas-apps) · [`/hot-dramas`](https://duan.cn/api/v1/agent/hot-dramas) · [`/ai-models`](https://duan.cn/api/v1/agent/ai-models) · [`/model-deals`](https://duan.cn/api/v1/agent/model-deals) · [`/prompts`](https://duan.cn/api/v1/agent/prompts) · [`/overseas-radar`](https://duan.cn/api/v1/agent/overseas-radar)
 - 完整工具列表与参数说明：[https://duan.cn/agent](https://duan.cn/agent?ref=github) · [English Global Hub](https://duan.cn/en?ref=github) · [OpenAPI v1](https://duan.cn/openapi-v1.json) · [llms.txt](https://duan.cn/llms.txt)
 
 ### 内置 11 个只读 MCP 工具（Keyless Streamable HTTP）
