@@ -7,9 +7,15 @@
 
 <p align="center">
   <a href="https://duan.cn/agent?ref=github"><img src="https://img.shields.io/badge/MCP_Endpoint-duan.cn%2Fapi%2Fmcp-4f46e5?style=flat-square" alt="MCP Endpoint" /></a>
+  <a href="https://duan.cn/subscribe?ref=github"><img src="https://img.shields.io/badge/Free_Bot-公司群早报-0f766e?style=flat-square" alt="Group Briefing" /></a>
   <a href="https://duan.cn/rankings/models?ref=github"><img src="https://img.shields.io/badge/Live_Data-AI_模型天梯-c83226?style=flat-square" alt="AI Models" /></a>
-  <a href="https://duan.cn/tools?ref=github"><img src="https://img.shields.io/badge/Tools-出海工具箱-176b75?style=flat-square" alt="Tools" /></a>
+  <a href="https://duan.cn/tools/revenue?ref=github"><img src="https://img.shields.io/badge/Tools-红果AI分账计算器-176b75?style=flat-square" alt="Revenue Calculator" /></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-111827?style=flat-square" alt="MIT License" /></a>
+</p>
+
+<p align="center">
+  <a href="https://duan.cn/rankings/models?ref=github-badge"><img src="https://duan.cn/og/badge/ai-models.svg" alt="duan.cn AI 短剧视频模型性价比 Top 5" width="48%" /></a>
+  <a href="https://duan.cn/rankings/overseas?ref=github-badge"><img src="https://duan.cn/og/badge/overseas-top5.svg" alt="duan.cn 海外短剧 App 实时 Top 5" width="48%" /></a>
 </p>
 
 ---
@@ -88,6 +94,8 @@ cp -r duan-mcp-skills/skills/* ~/.claude/skills/
 ## 3. 配套开源库与在线工具
 
 - 📚 **AI 短剧 & 出海实战全景知识库（每日自动同步榜单）**：[github.com/duan-cn/awesome-ai-short-drama](https://github.com/duan-cn/awesome-ai-short-drama)
+- 📬 **免费公司群每日早报机器人（飞书 / 企微 / 钉钉 / Telegram）**：[duan.cn/subscribe](https://duan.cn/subscribe?ref=github)
+- 🧮 **红果 / 抖音 AI 剧分账计算器（含 2027 Q1 +10% 新政）**：[duan.cn/tools/revenue](https://duan.cn/tools/revenue?ref=github)
 - 📊 **AI 视频模型性价比天梯与整剧算账台**：[duan.cn/rankings/models](https://duan.cn/rankings/models?ref=github)
 - 🌍 **46 国海外短剧 App 榜与热播剧榜**：[duan.cn/rankings](https://duan.cn/rankings?ref=github)
 - 🛠️ **免登录出海实战工具箱（拒付自检 / 分镜 Prompt / ROI / UTM / 译制报价）**：[duan.cn/tools](https://duan.cn/tools?ref=github)
