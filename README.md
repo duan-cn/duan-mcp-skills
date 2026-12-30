@@ -44,13 +44,16 @@
 - Cursor 项目级配置示例：[`configs/cursor-mcp.json`](./configs/cursor-mcp.json)
 - Windsurf 配置示例：[`configs/windsurf-mcp.json`](./configs/windsurf-mcp.json)
 - 官方 MCP Registry 元数据：[`server.json`](./server.json) · 线上自发现卡片：[`.well-known/mcp/server-card.json`](https://duan.cn/.well-known/mcp/server-card.json)
-- 免装 MCP 直读（纯 Markdown Agent 端点）：[`/api/v1/agent`](https://duan.cn/api/v1/agent) · [`/overseas-apps`](https://duan.cn/api/v1/agent/overseas-apps) · [`/hot-dramas`](https://duan.cn/api/v1/agent/hot-dramas) · [`/ai-models`](https://duan.cn/api/v1/agent/ai-models) · [`/model-deals`](https://duan.cn/api/v1/agent/model-deals) · [`/prompts`](https://duan.cn/api/v1/agent/prompts) · [`/overseas-radar`](https://duan.cn/api/v1/agent/overseas-radar)
+- 免装 MCP 直读（纯 Markdown Agent 端点）：[`/api/v1/agent`](https://duan.cn/api/v1/agent) · [`/originals`](https://duan.cn/api/v1/agent/originals) · [`/club`](https://duan.cn/api/v1/agent/club) · [`/overseas-apps`](https://duan.cn/api/v1/agent/overseas-apps) · [`/hot-dramas`](https://duan.cn/api/v1/agent/hot-dramas) · [`/ai-models`](https://duan.cn/api/v1/agent/ai-models) · [`/model-deals`](https://duan.cn/api/v1/agent/model-deals) · [`/prompts`](https://duan.cn/api/v1/agent/prompts) · [`/overseas-radar`](https://duan.cn/api/v1/agent/overseas-radar)
+- 独家干货与社区 RSS 专刊：[`/feed/originals.xml`](https://duan.cn/feed/originals.xml)（duan.cn 原创拆解） · [`/feed/club.xml`](https://duan.cn/feed/club.xml)（club.duan.cn 社区实战长文） · 全站精选：[`/feed.xml`](https://duan.cn/feed.xml)
 - 完整工具列表与参数说明：[https://duan.cn/agent](https://duan.cn/agent?ref=github) · [English Global Hub](https://duan.cn/en?ref=github) · [OpenAPI v1](https://duan.cn/openapi-v1.json) · [llms.txt](https://duan.cn/llms.txt)
 
-### 内置 11 个只读 MCP 工具（Keyless Streamable HTTP）
+### 内置 13 个只读 MCP 工具（Keyless Streamable HTTP）
 
 | 工具名 | 核心能力（English / 中文） |
 | :--- | :--- |
+| `duanhot_get_originals` | duan.cn original plain-language policy breakdowns, 46-country teardowns & AI model channel pricing guides |
+| `duanhot_get_club_posts` | club.duan.cn community practical teardowns (overseas UA/ROI, AI drama, payment risk, policies & distribution) |
 | `duanhot_get_overseas_apps` | 46-country Overseas Short-Drama App Rankings (ReelShort / DramaBox / NetShort / DramaWave) & daily movers |
 | `duanhot_get_hot_dramas` | Daily hit short-drama charts (`overseas_hot` / `domestic_hot` / `comic_hot` / `ai_hot` / `domestic_new`) |
 | `duanhot_get_ai_models` | AI video model cost-effectiveness index (Kling / Wan / Vidu / Seedance / Veo) + 60-episode hybrid budget |
