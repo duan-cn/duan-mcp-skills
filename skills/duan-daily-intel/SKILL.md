@@ -9,12 +9,19 @@ Use this skill when the user asks for today's short-drama industry news, oversea
 
 ## Data Sources (Live, Read-Only, Zero API Key)
 
-Prefer the `duan-cn` MCP server (`https://duan.cn/api/mcp`) if configured. Otherwise fetch the public JSON endpoints directly:
+Prefer the `duan-cn` MCP server (`https://duan.cn/api/mcp`, 14 read-only tools) if configured:
+- `duanhot_get_daily` / `duanhot_get_hot_topics` / `duanhot_get_latest` / `duanhot_search`
+- `duanhot_get_overseas_apps` (46-country dual-platform rankings) & `duanhot_get_hot_dramas` (5 boards, 190+ hit drama profiles)
+- `duanhot_get_originals` (plain-language policy & pricing breakdowns) & `duanhot_get_club_posts` (community teardowns)
+- `duanhot_ask_report` (50+ live data-grounded Ask duan.cn reports)
+
+Otherwise fetch the public JSON / Markdown endpoints directly:
 
 1. Latest daily report: `https://duan.cn/api/v1/dailies/latest`
 2. Real-time hot topics (no query params): `https://duan.cn/api/v1/hot-topics`
 3. Latest selected articles: `https://duan.cn/api/v1/items?mode=selected&window=24h&limit=20`
-4. Full site index for LLMs: `https://duan.cn/llms.txt`
+4. Original breakdowns & community teardowns (Markdown): `https://duan.cn/api/v1/agent/originals` & `https://duan.cn/api/v1/agent/club`
+5. Full site index for LLMs: `https://duan.cn/llms.txt`
 
 ## Output Structure
 
