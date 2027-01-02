@@ -2,7 +2,7 @@
 
 <p align="center">
   <strong>让 Claude / Cursor / Windsurf / Codex / OpenClaw 1 分钟接入全球短剧实时情报、46 国双端 App 榜、80+ 篇 Ask 实时研报与 AI 视频模型底价天梯</strong><br/>
-  <sub>Official open-source MCP &amp; Agent Skills pack by <a href="https://duan.cn/?ref=github">duan.cn</a> · v1.16.3 · 免费免 Key 开箱即用</sub>
+  <sub>Official open-source MCP &amp; Agent Skills pack by <a href="https://duan.cn/?ref=github">duan.cn</a> · v1.16.4 · 免费免 Key 开箱即用</sub>
 </p>
 
 <p align="center">
@@ -23,9 +23,9 @@
 
 ## 这是什么？
 
-面向短剧制片人、出海买量投手、AI 漫剧团队与 AI Agent 开发者提供的**标准远程 MCP 客户端配置 + 可复用 Skill 提示词包**（已同步 `duan.cn v1.16.3` 全量能力）：
+面向短剧制片人、出海买量投手、AI 漫剧团队与 AI Agent 开发者提供的**标准远程 MCP 客户端配置 + 可复用 Skill 提示词包**（已同步 `duan.cn v1.16.4` 全量能力）：
 
-- 🔌 **零 API Key 直连 14 个远程 MCP 工具**：直连 `https://duan.cn/api/mcp` 标准 Streamable HTTP MCP 服务端，覆盖 46 国实时 App 双端榜、260+ 部热播剧单剧档案、80+ 篇 Ask 实时数据研报、30 组海外 App 深度 PK、AI 视频模型底价天梯与一线实战社区。
+- 🔌 **零 API Key 直连 14 个远程 MCP 工具**：直连 `https://duan.cn/api/mcp` 标准 Streamable HTTP MCP 服务端，覆盖 46 国实时 App 双端榜、260+ 部热播剧单剧档案、80+ 篇 Ask 实时数据研报、40 套导演分镜 Prompt、16 篇行业权威指南、30 组海外 App 深度 PK、AI 视频模型底价天梯与一线实战社区。
 - 🧠 **3 套实战 Agent Skill**：直接装进 Claude Code / Cursor / Codex / OpenClaw，一句话自动生成《每日短剧晨报》、《60 集 AI 短剧混搭预算单》、《海外拒付红线自查报告》。
 - 🔒 **纯客户端配置与规范**：不包含任何闭源抓取脚本或隐私密钥，安全可审计。
 
@@ -102,10 +102,11 @@ cp -r duan-mcp-skills/skills/* ~/.claude/skills/
 
 ---
 
-## 3. 配套开源库与在线数据矩阵（v1.16.3）
+## 3. 配套开源库与在线数据矩阵（v1.16.4）
 
 - 📚 **AI 短剧 & 出海实战全景知识库（每日自动同步榜单）**：[github.com/duan-cn/awesome-ai-short-drama](https://github.com/duan-cn/awesome-ai-short-drama)
 - 🔎 **Ask duan.cn 实时行业研报库（80+ 篇数据研报，搜即生成）**：[duan.cn/ask](https://duan.cn/ask?ref=github)
+- 🎬 **40 套 AI 短剧与漫剧导演分镜 Prompt 库 + 16 篇行业权威指南库**：[Prompt 库](https://duan.cn/prompts?ref=github) · [权威指南库](https://duan.cn/qa?ref=github)
 - 🌍 **46 国海外短剧 App 实时双端榜 + 190+ 热播剧单剧档案页**：[duan.cn/rankings](https://duan.cn/rankings?ref=github) · [热播剧榜](https://duan.cn/rankings/dramas?ref=github)
 - ⚔️ **30 组头部海外短剧 App 深度 PK 对比页（中英双语）**：[ReelShort vs DramaBox](https://duan.cn/rankings/compare/reelshort-vs-dramabox?ref=github) · [English Hub](https://duan.cn/en?ref=github)
 - 📊 **AI 视频模型性价比天梯与 60 集整剧算账台**：[duan.cn/rankings/models](https://duan.cn/rankings/models?ref=github) · [免费额度追踪](https://duan.cn/rankings/models/deals?ref=github)
