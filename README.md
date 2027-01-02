@@ -1,14 +1,14 @@
 # duan-mcp-skills — AI 短剧 & 短剧出海 MCP 配置与 Agent Skill 工具包
 
 <p align="center">
-  <strong>让 Claude / Cursor / Windsurf / Codex / OpenClaw 1 分钟接入全球短剧实时情报、46 国双端 App 榜、50+ 篇 Ask 实时研报与 AI 视频模型底价天梯</strong><br/>
-  <sub>Official open-source MCP &amp; Agent Skills pack by <a href="https://duan.cn/?ref=github">duan.cn</a> · v1.15.2 · 免费免 Key 开箱即用</sub>
+  <strong>让 Claude / Cursor / Windsurf / Codex / OpenClaw 1 分钟接入全球短剧实时情报、46 国双端 App 榜、60+ 篇 Ask 实时研报与 AI 视频模型底价天梯</strong><br/>
+  <sub>Official open-source MCP &amp; Agent Skills pack by <a href="https://duan.cn/?ref=github">duan.cn</a> · v1.16.2 · 免费免 Key 开箱即用</sub>
 </p>
 
 <p align="center">
   <a href="https://duan.cn/agent?ref=github"><img src="https://img.shields.io/badge/MCP_Endpoint-14_Tools_%7C_Keyless-4f46e5?style=flat-square" alt="MCP Endpoint" /></a>
   <a href="https://glama.ai/mcp/connectors/cn.duan/short-drama-mcp"><img src="https://glama.ai/mcp/connectors/cn.duan/short-drama-mcp/badges/score.svg" alt="duan.cn MCP connector on Glama" /></a>
-  <a href="https://duan.cn/ask?ref=github"><img src="https://img.shields.io/badge/Ask_duan.cn-50%2B_实时研报-111827?style=flat-square" alt="Ask duan.cn" /></a>
+  <a href="https://duan.cn/ask?ref=github"><img src="https://img.shields.io/badge/Ask_duan.cn-60%2B_实时研报-111827?style=flat-square" alt="Ask duan.cn" /></a>
   <a href="https://duan.cn/rankings/models?ref=github"><img src="https://img.shields.io/badge/Live_Data-AI_模型天梯-c83226?style=flat-square" alt="AI Models" /></a>
   <a href="https://duan.cn/tools?ref=github"><img src="https://img.shields.io/badge/Tools-12_款免费出海工具-176b75?style=flat-square" alt="12 Free Tools" /></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-111827?style=flat-square" alt="MIT License" /></a>
@@ -23,9 +23,9 @@
 
 ## 这是什么？
 
-面向短剧制片人、出海买量投手、AI 漫剧团队与 AI Agent 开发者提供的**标准远程 MCP 客户端配置 + 可复用 Skill 提示词包**（已同步 `duan.cn v1.15.2` 全量能力）：
+面向短剧制片人、出海买量投手、AI 漫剧团队与 AI Agent 开发者提供的**标准远程 MCP 客户端配置 + 可复用 Skill 提示词包**（已同步 `duan.cn v1.16.2` 全量能力）：
 
-- 🔌 **零 API Key 直连 14 个远程 MCP 工具**：直连 `https://duan.cn/api/mcp` 标准 Streamable HTTP MCP 服务端，覆盖 46 国实时 App 双端榜、190+ 部热播剧单剧档案、50+ 篇 Ask 实时数据研报、20 组海外 App 深度 PK、AI 视频模型底价天梯与一线实战社区。
+- 🔌 **零 API Key 直连 14 个远程 MCP 工具**：直连 `https://duan.cn/api/mcp` 标准 Streamable HTTP MCP 服务端，覆盖 46 国实时 App 双端榜、260+ 部热播剧单剧档案、60+ 篇 Ask 实时数据研报、20 组海外 App 深度 PK、AI 视频模型底价天梯与一线实战社区。
 - 🧠 **3 套实战 Agent Skill**：直接装进 Claude Code / Cursor / Codex / OpenClaw，一句话自动生成《每日短剧晨报》、《60 集 AI 短剧混搭预算单》、《海外拒付红线自查报告》。
 - 🔒 **纯客户端配置与规范**：不包含任何闭源抓取脚本或隐私密钥，安全可审计。
 
@@ -66,7 +66,7 @@ claude mcp add --transport http duan-cn https://duan.cn/api/mcp
 
 | 工具名 | 核心能力（English / 中文） |
 | :--- | :--- |
-| `duanhot_ask_report` | Query or synthesize live data-grounded industry reports from Ask duan.cn (50+ cached reports grounded in 46-country rankings, AI model prices & policy rules) |
+| `duanhot_ask_report` | Query or synthesize live data-grounded industry reports from Ask duan.cn (60+ cached reports grounded in 46-country rankings, AI model prices & policy rules) |
 | `duanhot_get_originals` | duan.cn original plain-language policy breakdowns, 46-country teardowns & AI model channel pricing guides |
 | `duanhot_get_club_posts` | club.duan.cn community practical teardowns (overseas UA/ROI, AI drama, payment risk, policies & distribution) |
 | `duanhot_get_overseas_apps` | 46-country Overseas Short-Drama App Rankings (App Store + Google Play fusion Duan Index 2.0: ReelShort / DramaBox / NetShort / DramaWave) & daily movers |
@@ -102,10 +102,10 @@ cp -r duan-mcp-skills/skills/* ~/.claude/skills/
 
 ---
 
-## 3. 配套开源库与在线数据矩阵（v1.15.2）
+## 3. 配套开源库与在线数据矩阵（v1.16.2）
 
 - 📚 **AI 短剧 & 出海实战全景知识库（每日自动同步榜单）**：[github.com/duan-cn/awesome-ai-short-drama](https://github.com/duan-cn/awesome-ai-short-drama)
-- 🔎 **Ask duan.cn 实时行业研报库（50+ 篇数据研报，搜即生成）**：[duan.cn/ask](https://duan.cn/ask?ref=github)
+- 🔎 **Ask duan.cn 实时行业研报库（60+ 篇数据研报，搜即生成）**：[duan.cn/ask](https://duan.cn/ask?ref=github)
 - 🌍 **46 国海外短剧 App 实时双端榜 + 190+ 热播剧单剧档案页**：[duan.cn/rankings](https://duan.cn/rankings?ref=github) · [热播剧榜](https://duan.cn/rankings/dramas?ref=github)
 - ⚔️ **20 组头部海外短剧 App 深度 PK 对比页（中英双语）**：[ReelShort vs DramaBox](https://duan.cn/rankings/compare/reelshort-vs-dramabox?ref=github) · [English Hub](https://duan.cn/en?ref=github)
 - 📊 **AI 视频模型性价比天梯与 60 集整剧算账台**：[duan.cn/rankings/models](https://duan.cn/rankings/models?ref=github) · [免费额度追踪](https://duan.cn/rankings/models/deals?ref=github)
